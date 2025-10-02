@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App (Multi-Subject)</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .home { text-align:center; padding:16px; }
+    .subjects { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:12px 0; }
+    .subject-btn { padding:10px 14px; border:1px solid #ccc; border-radius:8px; cursor:pointer; }
+    #nav { display:flex; gap:8px; justify-content:center; margin-top:12px; }
+    #prev-btn, #next-btn { padding:10px 16px; border-radius:8px; cursor:pointer; }
+    #question { font-weight:600; margin:12px 0; }
+    .option-btn { display:block; width:100%; margin:8px 0; padding:10px; border-radius:8px; border:1px solid #ddd; cursor:pointer; }
+    .hide { display:none; }
+    #result { text-align:center; padding:16px; }
+    #subject-title { text-align:center; }
+    #timer { font-weight:bold; margin:8px; text-align:center; }
+    #progress-container { width:100%; background:#eee; height:20px; border-radius:10px; overflow:hidden; margin:10px 0; }
+    #progress-bar { height:100%; width:0%; background:#4caf50; text-align:center; font-size:12px; color:#fff; }
+    .credit { margin-top:20px; font-size:14px; font-style:italic; color:#444; text-align:center; }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>🌸 राधे-राधे 🙏</h1>
+    <h2>Quiz Application</h2>
+
+    <div id="home" class="home">
+      <p>Select a subject to start:</p>
+      <div id="subjects" class="subjects"></div>
+      <div class="credit">Created by Rajesh Saini</div>
+    </div>
+
+    <div id="quiz" class="hide">
+      <h3 id="subject-title"></h3>
+      <div id="timer">Time Left: 20s</div>
+      <div id="progress-container"><div id="progress-bar">0%</div></div>
+      <div id="question"></div>
+      <div id="options"></div>
+      <div id="nav">
+        <button id="prev-btn">Back</button>
+        <button id="next-btn">Next</button>
+      </div>
+    </div>
+
+    <div id="result" class="hide">
+      <h2 id="result-heading"></h2>
+      <p id="result-details"></p>
+      <div class="credit">Created by Rajesh Saini</div>
+      <button id="restart-btn">Go to Home</button>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
